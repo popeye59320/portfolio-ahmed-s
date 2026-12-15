@@ -300,9 +300,9 @@
     },
     {
       id: "ircem-temp",
-      fr: { date: "Août – sept. 2023", t: "Chargé administratif (intérim)", org: "Groupe IRCEM, Roubaix",
+      fr: { date: "Août – sept. 2023", t: "Chargé administratif", org: "Groupe IRCEM, Roubaix",
         b: ["Mise en conformité RGPD de données clients, vérification et suivi de dossiers."] },
-      en: { date: "Aug – Sep 2023", t: "Administrative Officer (temporary)", org: "Groupe IRCEM, Roubaix",
+      en: { date: "Aug – Sep 2023", t: "Administrative Officer", org: "Groupe IRCEM, Roubaix",
         b: ["Ensured GDPR-compliant client data records; case verification and follow-up."] }
     },
     {
