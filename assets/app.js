@@ -15,7 +15,7 @@
       role: "Analyste SOC / Administrateur cybersécurité",
       hero_lead: "En alternance en cybersécurité chez Groupe IRCEM depuis septembre 2024, en Mastère Infrastructures et Cybersécurité au CESI. Je travaille sur Active Directory, les pare-feu, les accès (MFA, moindre privilège) et la supervision des alertes. Je documente également chaque procédure pour qu'elle serve à l'équipe. Je prends mes sujets en main, je les mène de bout en bout en autonomie et je rends compte de mon avancement.",
       cta_incident: "Voir un incident de bout en bout",
-      facts: "Certifié Stormshield CSNA et Fortinet NSE 1, 2 et 3. Je cherche un CDI en cybersécurité et réseaux (SOC, administration sécurité, pare-feu), disponible début octobre 2027, à l'issue de mon alternance qui se termine le 24 septembre 2027, dans la métropole lilloise. Opérationnel rapidement, je peux prendre en charge des missions en autonomie dès mon arrivée.",
+      facts: "Certifié Stormshield CSNA et Fortinet NSE 1, 2 et 3. Membre du CLUSIR Hauts-de-France. Je cherche un CDI en cybersécurité et réseaux (SOC, administration sécurité, pare-feu), disponible début octobre 2027, à l'issue de mon alternance qui se termine le 24 septembre 2027, dans la métropole lilloise. Opérationnel rapidement, je peux prendre en charge des missions en autonomie dès mon arrivée.",
       globe_label: "Globe 3D animé : attaques fictives interceptées vers Lille. Faites glisser pour le faire tourner.",
       legend: function () { return '<b class="a">Arc ambre</b> : attaque simulée. <b class="c">Anneau cyan</b> : interception. Trafic fictif, globe orientable à la souris.'; },
       hub: "Lille",
@@ -51,7 +51,7 @@
       role: "SOC Analyst / Cybersecurity Administrator",
       hero_lead: "Work-study cybersecurity role at Groupe IRCEM since September 2024, alongside a Master's in Infrastructure and Cybersecurity at CESI. I work on Active Directory, firewalls, access control (MFA, least privilege) and alert monitoring. I also document every procedure so the team can reuse it. I take ownership of my tasks, carry them through on my own and keep the team informed of my progress.",
       cta_incident: "Follow an incident end to end",
-      facts: "Stormshield CSNA and Fortinet NSE 1, 2 and 3 certified. I am looking for a permanent (CDI) position in cybersecurity and networks (SOC, security administration, firewalls), available early October 2027, after my work-study contract ends on 24 September 2027, in the Lille area. Quickly operational, I can take on assignments autonomously from day one.",
+      facts: "Stormshield CSNA and Fortinet NSE 1, 2 and 3 certified. Member of CLUSIR Hauts-de-France. I am looking for a permanent (CDI) position in cybersecurity and networks (SOC, security administration, firewalls), available early October 2027, after my work-study contract ends on 24 September 2027, in the Lille area. Quickly operational, I can take on assignments autonomously from day one.",
       globe_label: "Animated 3D globe: fictional attacks intercepted towards Lille. Drag to rotate it.",
       legend: function () { return '<b class="a">Amber arc</b>: simulated attack. <b class="c">Cyan ring</b>: interception. Fictional traffic, drag the globe to rotate it.'; },
       hub: "Lille",
@@ -96,6 +96,7 @@
     { id: "sbd", d: "gov", fr: "Security by Design", en: "Security by Design" },
     { id: "risk", d: "gov", fr: "Analyse de risques", en: "Risk analysis" },
     { id: "audit", d: "gov", fr: "Audits et contrôles", en: "Audits and controls" },
+    { id: "veille", d: "gov", fr: "Veille réglementaire et technologique", en: "Regulatory and technology watch" },
     { id: "docs", d: "gov", fr: "Politiques et procédures", en: "Policies and procedures" },
 
     { id: "siem", d: "det", fr: "SIEM", en: "SIEM" },
@@ -106,6 +107,8 @@
     { id: "attack", d: "det", fr: "MITRE ATT&CK", en: "MITRE ATT&CK" },
     { id: "playbooks", d: "det", fr: "Playbooks", en: "Playbooks" },
     { id: "pentest", d: "det", fr: "Tests d'intrusion", en: "Penetration testing" },
+    { id: "defender", d: "det", fr: "Microsoft Defender", en: "Microsoft Defender" },
+    { id: "tuning", d: "det", fr: "Règles de détection (tuning)", en: "Detection rules (tuning)" },
     { id: "vuln", d: "det", fr: "Gestion des vulnérabilités", en: "Vulnerability management" },
 
     { id: "ad", d: "infra", fr: "Active Directory", en: "Active Directory" },
@@ -281,19 +284,23 @@
       id: "ircem", open: true,
       fr: { date: "Depuis sept. 2024", t: "Administrateur Cybersécurité / SOC Analyst", org: "Groupe IRCEM, Roubaix (alternance)",
         b: [
-          "Security by Design et analyse de risques (AIPD) des projets IT, avec le DPO ; déploiement de CISO Assistant.",
-          "Audits de sécurité internes et tests d'intrusion, avec recommandations et suivi des plans d'action.",
+          "Security by Design dès l'amont des projets IT ; avec le DPO, protection des données sensibles (dont données de santé : contrôle d'accès, traçabilité, AIPD) ; déploiement de CISO Assistant.",
+          "Audits internes du SI (revue des comptes à privilèges, audits des mots de passe, configurations faibles dans Active Directory) et tests d'intrusion ; recommandations de sécurité et suivi des plans d'action correctifs.",
           "Contribution à la documentation des politiques et procédures de sécurité ; évaluations techniques d'appels d'offres cybersécurité.",
-          "Analyse d'alertes SIEM, EDR et NDR ; gestion d'incidents de niveau 3.",
+          "Analyse et qualification d'alertes SIEM, EDR, NDR et supervision des accès aux données ; gestion d'incidents de niveau 3 : investigation, corrélation d'événements, cause racine, pilotage de la remédiation.",
+          "Coordination avec les équipes infrastructure, réseau et poste de travail pendant la réponse à incident.",
+          "Administration et optimisation des règles de détection (tuning, réduction des faux positifs) ; Microsoft Defender : alertes, posture de sécurité, suivi des vulnérabilités.",
           "Playbooks de réponse à incident alignés sur MITRE ATT&CK ; rapport post-incident d'une attaque de phishing et de vishing.",
           "Hyperviseur Proxmox pour l'analyse de menaces et la collecte d'IOC."
         ] },
       en: { date: "Since Sep 2024", t: "Cybersecurity Administrator / SOC Analyst", org: "Groupe IRCEM, Roubaix (work-study)",
         b: [
-          "Security by Design and risk analysis (DPIA) in IT projects, with the DPO; deployed CISO Assistant.",
-          "Internal security audits and penetration tests, with recommendations and action-plan follow-up.",
+          "Security by Design from the early phases of IT projects; with the DPO, protection of sensitive data (including health data: access control, traceability, DPIA); deployed CISO Assistant.",
+          "Internal IS audits (privileged-account review, password audits, weak Active Directory configurations) and penetration tests; security recommendations and corrective action-plan follow-up.",
           "Contributed to security policy and procedure documentation; technical evaluations for cybersecurity tenders.",
-          "SIEM, EDR and NDR alert analysis; Level-3 incident handling.",
+          "Analysis and triage of SIEM, EDR, NDR and data-access monitoring alerts; Level-3 incident handling: in-depth investigation, event correlation, root cause, remediation follow-through.",
+          "Coordination with infrastructure, network and workstation teams during incident response.",
+          "Administration and tuning of detection rules (false-positive reduction); Microsoft Defender: alerts, security posture, vulnerability tracking.",
           "Incident response playbooks mapped to MITRE ATT&CK; post-incident report for a phishing and vishing attack.",
           "Proxmox hypervisor for threat analysis and IOC collection."
         ] }
@@ -301,16 +308,16 @@
     {
       id: "ircem-temp",
       fr: { date: "Août – sept. 2023", t: "Chargé administratif", org: "Groupe IRCEM, Roubaix",
-        b: ["Mise en conformité RGPD de données clients, vérification et suivi de dossiers."] },
+        b: ["Mise en conformité RGPD de données clients : mise à jour des codes fiscaux, révision des RIB et adresses, vérification et suivi du statut des dossiers."] },
       en: { date: "Aug – Sep 2023", t: "Administrative Officer", org: "Groupe IRCEM, Roubaix",
-        b: ["Ensured GDPR-compliant client data records; case verification and follow-up."] }
+        b: ["GDPR-compliant client data records: tax-code updates, bank-detail and address review, case status verification and follow-up."] }
     },
     {
       id: "dari",
       fr: { date: "Mai – juil. 2023", t: "Technicien informatique (stage)", org: "DARI IT, Villeneuve-d'Ascq",
-        b: ["Configuration d'infrastructures (Ivanti), migration de données, support technique."] },
+        b: ["Configuration d'infrastructures (Ivanti), migration de données, assistance technique et suivi de projets clients ; mise en place d'une bibliothèque de gestion électronique de documents (GED)."] },
       en: { date: "May – Jul 2023", t: "IT Technician (internship)", org: "DARI IT, Villeneuve-d'Ascq",
-        b: ["Configured infrastructure (Ivanti), managed data migration, provided technical support."] }
+        b: ["Configured infrastructure (Ivanti), managed data migration, provided technical support and followed client projects; set up an electronic document management (EDM) library."] }
     }
   ];
 
@@ -324,8 +331,8 @@
     },
     {
       id: "junia",
-      fr: { date: "2024 – 2025", t: "Bachelor Administrateur d'Infrastructures Sécurisées, Cybersécurité", org: "Junia Ingénieurs, Lille", b: ["Diplôme obtenu."] },
-      en: { date: "2024 – 2025", t: "Bachelor's, Secure Infrastructure Administration and Cybersecurity", org: "Junia Engineering School, Lille", b: ["Degree completed."] }
+      fr: { date: "2024 – 2025", t: "Bachelor Administrateur d'Infrastructures Sécurisées, Cybersécurité", org: "Junia Ingénieurs, Lille", b: ["Diplôme obtenu. Administration et sécurisation d'infrastructures virtualisées (Windows, Linux, QoS, ITIL, ISO 27001), création d'un cluster Proxmox, analyse de risques, mise en place d'une PSSI, gestion de projet."] },
+      en: { date: "2024 – 2025", t: "Bachelor's, Secure Infrastructure Administration and Cybersecurity", org: "Junia Engineering School, Lille", b: ["Degree completed. Administration and hardening of virtualized infrastructure (Windows, Linux, QoS, ITIL, ISO 27001), Proxmox cluster build, risk analysis, security policy (PSSI) design, project management."] }
     },
     {
       id: "bts",
