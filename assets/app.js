@@ -13,9 +13,9 @@
       avail_short: "Recherche un CDI · disponible début octobre 2027",
       hero_l1: "Je sécurise les réseaux,", hero_l2: "je surveille les alertes,", hero_l3: "je documente tout.",
       role: "Analyste SOC / Administrateur cybersécurité",
-      hero_lead: "En alternance en cybersécurité chez Groupe IRCEM depuis septembre 2024, en Mastère Infrastructures et Cybersécurité au CESI. Je travaille sur Active Directory, les pare-feu, les accès (MFA, moindre privilège) et la supervision des alertes, et je documente chaque procédure pour qu'elle serve à l'équipe. Je prends mes sujets en main, je les mène de bout en bout en autonomie et je rends compte clairement.",
+      hero_lead: "En alternance en cybersécurité chez Groupe IRCEM depuis septembre 2024, en Mastère Infrastructures et Cybersécurité au CESI. Je travaille sur Active Directory, les pare-feu, les accès (MFA, moindre privilège) et la supervision des alertes. Je documente également chaque procédure pour qu'elle serve à l'équipe. Je prends mes sujets en main, je les mène de bout en bout en autonomie et je rends compte de mon avancement.",
       cta_incident: "Voir un incident de bout en bout",
-      facts: "Certifié Stormshield CSNA et Fortinet NSE 1, 2 et 3. Je cherche un CDI en cybersécurité et réseaux (SOC, administration sécurité, pare-feu), disponible début octobre 2027, à l'issue de mon alternance qui se termine le 24 septembre 2027, dans la métropole lilloise. Autonome, je peux prendre un sujet en charge dès les premières semaines.",
+      facts: "Certifié Stormshield CSNA et Fortinet NSE 1, 2 et 3. Je cherche un CDI en cybersécurité et réseaux (SOC, administration sécurité, pare-feu), disponible début octobre 2027, à l'issue de mon alternance qui se termine le 24 septembre 2027, dans la métropole lilloise. Opérationnel rapidement, je peux prendre en charge des missions en autonomie dès mon arrivée.",
       globe_label: "Globe 3D animé : attaques fictives interceptées vers Lille. Faites glisser pour le faire tourner.",
       legend: function () { return '<b class="a">Arc ambre</b> : attaque simulée. <b class="c">Anneau cyan</b> : interception. Trafic fictif, globe orientable à la souris.'; },
       hub: "Lille",
@@ -36,7 +36,7 @@
       see_detail: "Voir le détail", close: "Fermer", skills_label: "Compétences",
       certs_h: "Certifications",
       contact_h: "Échangeons",
-      contact_lead: "Je cherche un CDI en cybersécurité et réseaux, disponible début octobre 2027 (mon alternance se termine le 24 septembre 2027), dans la métropole lilloise. Un message sur LinkedIn suffit, je réponds vite.",
+      contact_lead: "Je cherche un CDI en cybersécurité et réseaux, disponible début octobre 2027 (mon alternance se termine le 24 septembre 2027), dans la métropole lilloise. Un message sur LinkedIn suffit, je suis très réactif.",
       copy_mail: "Copier l'adresse e-mail", write: "Écrire un e-mail", copied: "Adresse copiée : ",
       cv_fr: "CV (FR)", cv_en: "CV (EN)",
       footer: "Page statique : pas de cookies, pas de traceurs, polices hébergées avec le site. Données du globe et journal d'événements fictifs. Mise à jour en décembre 2026.",
@@ -49,9 +49,9 @@
       avail_short: "Seeking a permanent role · available early October 2027",
       hero_l1: "I secure networks,", hero_l2: "I monitor alerts,", hero_l3: "I document everything.",
       role: "SOC Analyst / Cybersecurity Administrator",
-      hero_lead: "Work-study cybersecurity role at Groupe IRCEM since September 2024, alongside a Master's in Infrastructure and Cybersecurity at CESI. I work on Active Directory, firewalls, access control (MFA, least privilege) and alert monitoring, and I document every procedure so the team can reuse it. I take ownership of my tasks, carry them through on my own and report back clearly.",
+      hero_lead: "Work-study cybersecurity role at Groupe IRCEM since September 2024, alongside a Master's in Infrastructure and Cybersecurity at CESI. I work on Active Directory, firewalls, access control (MFA, least privilege) and alert monitoring. I also document every procedure so the team can reuse it. I take ownership of my tasks, carry them through on my own and keep the team informed of my progress.",
       cta_incident: "Follow an incident end to end",
-      facts: "Stormshield CSNA and Fortinet NSE 1, 2 and 3 certified. I am looking for a permanent (CDI) position in cybersecurity and networks (SOC, security administration, firewalls), available early October 2027, after my work-study contract ends on 24 September 2027, in the Lille area. Autonomous, I can own a topic from the first weeks.",
+      facts: "Stormshield CSNA and Fortinet NSE 1, 2 and 3 certified. I am looking for a permanent (CDI) position in cybersecurity and networks (SOC, security administration, firewalls), available early October 2027, after my work-study contract ends on 24 September 2027, in the Lille area. Quickly operational, I can take on assignments autonomously from day one.",
       globe_label: "Animated 3D globe: fictional attacks intercepted towards Lille. Drag to rotate it.",
       legend: function () { return '<b class="a">Amber arc</b>: simulated attack. <b class="c">Cyan ring</b>: interception. Fictional traffic, drag the globe to rotate it.'; },
       hub: "Lille",
@@ -72,7 +72,7 @@
       see_detail: "See details", close: "Close", skills_label: "Skills",
       certs_h: "Certifications",
       contact_h: "Let's talk",
-      contact_lead: "I am looking for a permanent (CDI) position in cybersecurity and networks, available early October 2027 (my work-study contract ends 24 September 2027), in the Lille area. A LinkedIn message is enough, and I reply quickly.",
+      contact_lead: "I am looking for a permanent (CDI) position in cybersecurity and networks, available early October 2027 (my work-study contract ends 24 September 2027), in the Lille area. A LinkedIn message is enough, and I am very responsive.",
       copy_mail: "Copy email address", write: "Send an email", copied: "Address copied: ",
       cv_fr: "CV (FR)", cv_en: "Resume (EN)",
       footer: "Static page: no cookies, no trackers, fonts hosted with the site. Globe data and event log are fictional. Updated December 2026.",
@@ -311,13 +311,6 @@
         b: ["Configuration d'infrastructures (Ivanti), migration de données, support technique."] },
       en: { date: "May – Jul 2023", t: "IT Technician (internship)", org: "DARI IT, Villeneuve-d'Ascq",
         b: ["Configured infrastructure (Ivanti), managed data migration, provided technical support."] }
-    },
-    {
-      id: "lidl",
-      fr: { date: "Mars – sept. 2024", t: "Équipier polyvalent étudiant", org: "Lidl France, Wattignies",
-        b: ["Service client, gestion des stocks et de la caisse."] },
-      en: { date: "Mar – Sep 2024", t: "Multi-purpose store assistant (student job)", org: "Lidl France, Wattignies",
-        b: ["Customer service, stock and till management."] }
     }
   ];
 
